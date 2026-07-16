@@ -1,0 +1,12 @@
+{
+  "name": "mudams-bot",
+  "version": "1.0.0",
+  "description": "Willkommensbot für den Mudams Discord-Server",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.21.0"
+  }
+}
